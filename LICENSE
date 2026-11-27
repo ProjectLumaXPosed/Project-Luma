@@ -1,0 +1,21 @@
+Proprietary Software License — Project Luma
+Copyright (c) 2026 ProjectLumaXposed. All Rights Reserved.
+
+1. Ownership
+Project Luma, including all compiled binaries, APK packages, resources, assets, UI designs, layouts, and underlying code (collectively, the "Software"), is the exclusive, proprietary property of ProjectLumaXposed.
+
+2. Limited Grant of Use
+You are granted a limited, non-exclusive, non-transferable, revocable license to download and install the unmodified Software strictly for personal, non-commercial use on your own Android device.
+
+3. Strict Restrictions
+Unless explicitly authorized in writing by ProjectLumaXposed, you may NOT:
+- Copy, modify, adapt, translate, or create derivative works based on the Software.
+- Decompile, disassemble, reverse engineer, unpack, or attempt to extract the source code, assets, hooks, or resources from the APK.
+- Redistribute, mirror, re-upload, sublicense, sell, rent, or host the Software on third-party websites, Telegram channels, or file-sharing platforms. Share only the official GitHub Releases or XDA Forums links.
+- Remove, alter, or obscure any copyright, branding, or proprietary notices within the Software.
+
+4. Disclaimer of Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. BECAUSE THIS SOFTWARE MODIFIES SYSTEM-LEVEL COMPONENTS (SYSTEMUI / XPOSED / VECTOR), YOU USE IT ENTIRELY AT YOUR OWN RISK. IN NO EVENT SHALL PROJECTLUMAXPOSED BE LIABLE FOR BOOTLOOPS, DATA LOSS, DEVICE DAMAGE, OR ANY OTHER DAMAGES ARISING FROM THE USE OR INABILITY TO USE THE SOFTWARE.
+
+5. Termination
+This license automatically terminates without notice if you violate any of these terms. Upon termination, you must immediately uninstall and destroy all copies of the Software in your possession.
