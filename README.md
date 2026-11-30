@@ -39,7 +39,7 @@ Project Luma brings an authentic iOS 26 aesthetic, Liquid Glass blur, and fluid 
 
 ## ☕ Support Development
 Project Luma is 100% free and built by a solo indie developer. If you enjoy the module and want to help cover development costs and keep the project running:
-- **Ko-fi:** [Support Project Luma on Ko-fi]([https://ko-fi.com](https://ko-fi.com/projectluma))
+- **Ko-fi:** [Support Project Luma on Ko-fi](https://ko-fi.com/projectluma)
 
 ---
 
