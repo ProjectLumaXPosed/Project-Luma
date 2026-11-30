@@ -31,6 +31,7 @@ Project Luma brings an authentic iOS 26 aesthetic, Liquid Glass blur, and fluid 
 
 ## 🐛 Reporting Bugs & Community
 - **Discord Community:** [Join the Project Luma Discord](https://discord.gg/Shb7WMwpzn) for live updates, support, and discussion.
+- **Telegram Community:** [Join the Project Luma Telegram](https://t.me/LumaSystemUI) for live updates, support, and discussion.
 - **Official XDA Thread:** [Project Luma on XDA Forums](https://xdaforums.com)
 - **Issues:** Open a ticket in the discord community, or send a message in the telegram discussions channel and include your device model, ROM name, Android version (13–17), screenshots/screen recording, and LSPosed/Vector logs.
 
